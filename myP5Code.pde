@@ -11,12 +11,15 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
-  
+  noFill()
+ arc(200,300,149,170,radians(100), radians(270))
+
+ellipse(200,150,150,150)
+
 
   
 
 }
-
 //🟡Extra FUN Features Ms. Hall Added
 //Proceed with Caution (and Curiosity!)
 
@@ -37,7 +40,7 @@ void mousePressed(){
 //🟡Key Pressed Procedure - Runs When Keyboard Key is Pressed
 void keyPressed(){
   if(key == 'c' || key == 'C'){
-    background(255,255,255,100);
+    background(200,255,255,100);
   }
 
   if(key == 'r' || key == 'R'){
