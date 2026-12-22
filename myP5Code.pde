@@ -13,10 +13,21 @@ void draw(){
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   noFill()
  arc(200,300,149,170,radians(100), radians(270))
+ 
+arc(210,300,149,170,radians(100), radians(270))
 
-ellipse(200,150,150,150)
+ellipse(150,150,250,200);
+ellipse(340,150,100,150);
+ellipse(340,150,50,100);
+ellipse(220,100,20,30);
+ellipse(160,110,30,40)
 
+arc(290,210,70,50, radians(195), radians(290));
+arc(270,90,70,50, radians(9), radians(90));
 
+ellipse(20,90,60,50)
+ellipse(100,320,60,90)
+ellpise()
   
 
 }
